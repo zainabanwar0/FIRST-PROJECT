@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Coffee Website</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Header -->
+<header>
+   <div class="container">
+            <h1>Bean & Brew</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#cart">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="home" class="hero">
+        <div class="container">
+         <div class="hero-text">
+          <h2>Welcome to Bean & Brew</h2>
+        <p>Your daily dose of freshly brewed coffee</p>
+    </div>
+     </div>
+    </section>
+    <!-- About Section -->
+      <section id="about">
+    <div class="container">
+        <h2>About Bean & Brew</h2>
+        <p><strong>Bean & Brew</strong> is a coffee shop that focuses on quality, comfort, and customer satisfaction.</p>
+        <p>We offer a variety of coffee beverages made from freshly roasted beans. Our goal is to provide a pleasant environment for coffee lovers of all ages.</p>
+    </div>
+      </section>
+      <!-- Menu Section -->
+       <section id="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="espresso.jpeg" alt="espresso">
+                    <h3>Espresso</h3>
+                    <p>Strong and bold coffee shot</p>
+                    <p>$4</p>
+                    <button onclick="addToCart('Espresso - $4')">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="latte.jpeg" alt="latte">
+                    <h3>Latte</h3>
+                    <p>Smooth coffee with steamed milk</p>
+                    <p>$5</p>
+                    <button onclick="addToCart('Latte- $5')">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="cappucino.jpeg" alt="cappucino">
+                    <h3>Cappuccino</h3>
+                    <p>Rich espresso with milk and foam</p>
+                    <p>$5.50</p>
+                    <button onclick="addToCart('Cappuccino - $5.50')">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                <img src="americano.jpeg" alt="Americano">
+                <h3>Americano</h3>
+                <p>Espresso diluted with hot water</p>
+                <p>$3.50</p>
+                <button onclick="addToCart('Americano- $3.50')">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="mocha.jpeg" alt="Mocha">
+                <h3>Mocha</h3>
+                <p>Chocolate flavored coffee delight</p>
+                <p>$7</p>
+                <button onclick="addToCart('Mocha - $7')">Add to Cart</button>
+            </div>
+            </div>
+        </div>
+    </section>
+    
+     <section id="cart">
+        <div class="container">
+            <h2>Your Cart</h2>
+            <a href="#menu">Continue Shopping</a>
+            <div id="cartItems"></div>
+            <h3 id="total"></h3>
+            <a href="checkout.html">
+                <button>Proceed to Checkout</button>
+            </a>
+        </div>
+    </section>
+
+       <!-- Contact Section -->
+    <section id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="confirmation"></p>
+        <p>Email: <a href="mailto:info@beanbrew.com">info@beanbrew.com</a></p>
+        <p>Phone: +92 333 1234567</p>
+    </div>
+</section>
+ <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Company Info -->
+                <div class="footer-section">
+                    <h3>Bean & Brew</h3>
+                    <p>Your favorite coffee shop since 2020. We serve the finest coffee with love and passion.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">📺</a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#cart">Shopping Cart</a></li>
+                        <li><a href="#checkout">Checkout</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>📍 123 Coffee Street, Karachi, Pakistan</li>
+                        <li>📞 +92 333 1234567</li>
+                        <li>📧 info@beanbrew.com</li>
+                        <li>🕗 Mon-Sun: 7:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+    <script src="script.js"></script>
+</body>
+</html>
+       
+
+    

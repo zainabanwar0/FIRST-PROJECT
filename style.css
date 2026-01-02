@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --espresso: #2b1a12;
+    --dark-roast: #3a2317;
+    --mocha: #5a3a2e;
+    --latte: #8b6b5a;
+    --cream: #f4efe9;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--cream);
+    color: var(--dark-roast);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: var(--espresso);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e6d8cf;
+}
+
+nav a:hover {
+    color: var(--latte);
+}
+
+/* ===== HERO ===== */
+.hero {
+    height: 85vh;
+    background: linear-gradient(
+        rgba(43,26,18,0.75),
+        rgba(43,26,18,0.75)
+    ), url('coffee-bg.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    text-align: center;
+}
+
+.hero-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    color: #fff;
+}
+
+.hero-text p {
+    color: #e6d8cf;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 70px 0;
+}
+
+section h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: var(--espresso);
+}
+
+/* ===== ABOUT ===== */
+#about p {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+/* ===== MENU ===== */
+#menu {
+    background: #ede4db;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 35px;
+}
+
+.product-card {
+    background: var(--cream);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(43,26,18,0.25);
+    transition: 0.4s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin: 15px;
+    color: var(--espresso);
+}
+
+.product-card p {
+    margin: 0 15px 10px;
+    font-size: 14px;
+    color: var(--mocha);
+}
+
+.product-card button {
+    margin: 15px;
+    width: calc(100% - 30px);
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    background: var(--dark-roast);
+    color: #fff;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background: var(--mocha);
+}
+
+/* ===== CART ===== */
+#cartItems {
+    background: var(--cream);
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(43,26,18,0.2);
+}
+
+/* ===== CONTACT ===== */
+#contact {
+    background: #ede4db;
+}
+
+#contact form {
+    max-width: 420px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact input {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid var(--latte);
+}
+
+#contact button {
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: var(--espresso);
+    color: #fff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: var(--espresso);
+    color: #e6d8cf;
+    padding: 60px 0 30px;
+}
+
+.footer-section h3 {
+    color: #fff;
+}
+
+.footer-section a {
+    color: #e6d8cf;
+}
+/* ===== Coffee Mug Shade on Welcome Text ===== */
+.hero-text {
+    position: relative;
+    background: rgba(58, 35, 23, 0.8); /* coffee mug shade */
+    padding: 35px 55px;
+    border-radius: 22px 22px 45px 45px;
+    box-shadow:
+        inset 0 0 0 3px rgba(255, 255, 255, 0.08),
+        0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Text inside mug */
+.hero-text h2 {
+    color: #ffffff;
+}
+
+.hero-text p {
+    color: #e6d8cf;
+}
+
+/* ===== Coffee Mug Handle ===== */
+.hero-text::after {
+    content: "";
+    position: absolute;
+    width: 70px;
+    height: 120px;
+    right: -65px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 6px solid rgba(58, 35, 23, 0.75);
+    border-left: none;
+    border-radius: 0 60px 60px 0;
+}
+/* ===== Small Coffee Mugs at Bottom ===== */
+footer {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Left Mug */
+footer::before {
+    content: "☕";
+    position: absolute;
+    bottom: 10px;
+    left: 30px;
+    font-size: 38px;
+    opacity: 0.35;
+    transform: rotate(-10deg);
+}
+
+/* Right Mug */
+footer::after {
+    content: "☕";
+    position: absolute;
+    bottom: 10px;
+    right: 30px;
+    font-size: 38px;
+    opacity: 0.35;
+    transform: rotate(10deg);
+}
+
